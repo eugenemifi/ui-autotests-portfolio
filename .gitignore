@@ -1,0 +1,22 @@
+# Maven
+/target/
+*.log
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.vscode/
+
+# OS
+.DS_Store
+
+# Local overrides
+/src/test/resources/config.local.properties
+
+# Test artifacts
+/screenshots/

@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="UI Tests - All" verbose="1">
+    <test name="Web">
+        <classes>
+            <class name="com.portfolio.autotests.web.tests.WikipediaWebTests"/>
+        </classes>
+    </test>
+
+    <test name="Mobile">
+        <classes>
+            <class name="com.portfolio.autotests.mobile.tests.WikipediaMobileTests"/>
+        </classes>
+    </test>
+</suite>
